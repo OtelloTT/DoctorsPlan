@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    @apply bg-surface-muted font-sans text-text antialiased;
+  }
+}
+
+@layer utilities {
+  .safe-top {
+    padding-top: max(1.5rem, env(safe-area-inset-top));
+  }
+}
